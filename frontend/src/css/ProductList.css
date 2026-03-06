@@ -1,0 +1,42 @@
+.productlist{
+    width: 90vw;
+    max-width: 100vw;
+    margin: 1rem auto;
+    display: grid;
+    gap: 2rem;
+}
+
+@media screen and (min-width: 768px) {
+    .productlist{
+        grid-template-columns: repeat(4, 1fr);
+        align-items: start;
+    }
+    
+}
+
+.book{
+    border-radius: 1rem;
+    padding: 2rem;
+    text-align: center;
+    background-color: #fbf6ef;
+    min-height: 20rem;
+    max-width: 20rem;
+}
+
+.book:hover{
+    background-color: #f5efea;
+}
+
+.book h1 {
+    font-size: medium;
+}
+
+.book p {
+    font-size: smaller;
+    padding: 0.5rem;
+}
+
+.book img {
+    max-height: 50vh;
+    object-fit: cover;
+}
